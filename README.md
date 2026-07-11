@@ -15,3 +15,4 @@ A beautiful dashboard to track all of my automated projects to track their progr
 ```bash
 npm install
 npm run dev
+```
