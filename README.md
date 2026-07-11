@@ -1,6 +1,6 @@
 # My Capstone Project
 
-A beautiful dashboard to track all of my automated projects to track their progress and as well as their performance. (Temporary)
+A beautiful dashboard to track all of my automated projects to track their progress and as well as their performance.
 
 ## Stack
 
