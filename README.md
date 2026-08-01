@@ -1,6 +1,6 @@
 # My Capstone Project
 
-A beautiful dashboard to track all of my automated projects to track their progress and as well as their performance.
+A frontend portfolio and project dashboard built during the AI-assisted development track. The current frontend includes an accessible portfolio contact form with local validation.
 
 ## Stack
 
