@@ -1,6 +1,8 @@
 # My Capstone Project
 
-A beautiful dashboard to track all of my automated projects to track their progress and as well as their performance.
+A portfolio contact page built with React and TypeScript. It gives visitors a
+simple way to describe a project, validate their contact details, and open a
+drafted email message from the browser.
 
 ## Stack
 
